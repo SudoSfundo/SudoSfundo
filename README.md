@@ -33,7 +33,7 @@ Final-year IT student from South Africa, building full-stack apps and leaning in
 | August 2026 | Wrapped up ASP.net course | MongoDB Course & personal use Agent research | Agent building in motion |
 | September 2026 | MongoDB Course & Escaped 2026 | Personal use Agent research partially started | Agent building in motion, not there yet, I guess i lost here! + dig into MS Azure foundations  |
 | October 2026 | Microsoft Azure Fundamentals | Build with Azure | Fetching that MS Certification, feeling prepared |
-| November 2026 | Microsoft AZ900 Certified | Still building with Azure | Passed the cert but did not apply what the cost management module pointed to about killing a resource to avoid charges, just another reminder I guess when I got my bill. And that's my first quest "Killing the resource", resting, connecting with family and reflecting throughout December. So be sure to check out my badge/learned for December. Hopefully its `cookery` as the non unc's say!! ;)  |
+| November 2026 | Microsoft AZ900 Certified & I really pushed with my research almost at a point I am happy with, just the last 20% taking 80% longer | Still building with Azure | Passed the cert but did not apply what the cost management module pointed to about killing a resource to avoid charges, just another reminder I guess when I got my bill. And that's my first quest "Killing the resource", resting, connecting with family and reflecting throughout December. So be sure to check out my badge/learned for December. Hopefully its `cookery` as the non unc's say!! ;)  |
 
 <sub>Hold me accountable and track me :) .</sub>
 
